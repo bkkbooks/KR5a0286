@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0286/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0286/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 真仙祕傳火候法
+  date: '2015-08-28 23:44:21.823888'
+  source:
+    repository: kanripo
+    path: KR5a0286
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0286_000-HFL.yaml, hash: 'sha256:140504e58e9c997b096f23c6ca74a8f2c62b5628ef13ce784d4a2a2abfd17183'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0286_000-HFL.markers.yaml, hash: 'sha256:275eab9c28c4a1806eee34153af700af63340b70aa697c286fb7e3ff8204835e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0286_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2250
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:15eca7c66880d25038de6e449b2b0d6f2a18cc4fb80a5789da4de468aba162af
